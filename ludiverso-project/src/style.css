@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --primary-color: #171d35;
+    --secondary-color: #4b4f6a;
+    --yellow-color: #f7c548;
+    --purple-color: #90569e;
+
+    --primary-font: "Nunito", sans-serif;
+}
+
+::selection {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+body {
+    font-family: var(--primary-font);
+    color: var(--primary-color);
+}
+
+.header-top-msg {
+    padding: 3px 0;
+    background-color: var(--yellow-color);
+    span {
+        display: block;
+        text-align: center;
+        font-size: .875em;
+        color: var(--primary-color);
+        font-weight: 700;
+    }
+}
+
+header {
+    position: relative;
+    padding: 10px 0;
+    background-color: white;
+    .header-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        @media (max-width: 991px) {
+            flex-wrap: wrap;
+        }
+    }
+
+    .header-logo {
+        @media (max-width: 991px) {
+            order: 0;
+        }
+        a {
+            display: block;
+            img {
+                width: 80px;
+                @media (max-width: 767px) {
+                    width: 60px;
+                }
+            }
+        }
+    }
+
+    .header-btn-category__lines {
+        position: relative;
+        width: 25px;
+        height: 20px;
+        display: block;
+        span {
+            position: absolute;
+            display: block;
+            width: 100%;
+            height: 3px;
+            border-radius: 10px;
+            background-color: var(--primary-color);
+            left: 0;
+        }
+    }
+
+    .header-btn-category__lines--l1 {
+        top: 0;
+    }
+    
+    .header-btn-category__lines--l2 {
+        margin: auto;
+        top: 0;
+        bottom: 0;
+    }
+    .header-btn-category__lines--l3 {
+        bottom: 0;
+    }
+
+    .header-btn-category {
+        display: flex;
+        align-items: center;
+        @media (max-width: 991px) {
+            order: 2;
+        }
+        button {
+            display: flex;
+            align-items: center;
+            padding: 0;
+            border: none;
+            background-color: transparent;
+            span {
+                transition: .3s;
+            }
+            &:hover {
+                span {
+                    color: var(--purple-color);
+                    span {
+                        background-color: var(--purple-color);
+                    }
+                }
+            }
+        }
+    }
+
+    .header-btn-category__txt {
+        display: block;
+        margin-left: .5em;
+        font-size: 1.125em;
+        color: var(--primary-color);
+        font-weight: 700;
+        @media (max-width: 1199px) {
+            font-size: 1em;
+        }
+        @media (max-width: 991px) {
+            display: none;
+        }
+    }
+
+    .header-search {
+        @media (max-width: 991px) {
+            width: 100%;
+            margin: .5em 0 0;
+            order: 4;
+        }
+        i {
+            position: absolute;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            z-index: 1;
+        }
+        input {
+            width: 550px;
+            height: 45px;
+            padding-left: 45px;
+            border-color: var(--secondary-color);
+            @media (max-width: 1399px) {
+                width: 350px;
+            }
+            @media (max-width: 1199px) {
+                width: 300px;
+            }
+            @media (max-width: 991px) {
+                width: 100%;
+            }
+            &::placeholder {
+                color: var(--secondary-color);
+            }
+            &:focus {
+                border-color: var(--purple-color);
+                box-shadow: 0 0 0 .25rem rgba(144, 86, 158, .25);
+            }
+        }
+    }
+
+    .header-login {
+        @media (max-width: 991px) {
+            order: 1;
+        }
+        a {
+            display: flex;
+            align-items: center;
+            color: var(--primary-color);
+            font-weight: 700;
+            text-decoration: none;
+            transition: .3s;
+            i, span {
+                display: block;
+            }
+            i {
+                margin-right: .35em;
+                font-size: 20px;
+            }
+            &:hover {
+                color: var(--purple-color);
+            }
+        }
+    }
+
+    .header-dark-mode {
+        @media (max-width: 991px) {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+        }
+        button {
+            display: flex;
+            padding: .5em 1em;
+            border: none;
+            background-color: var(--primary-color);
+            border-radius: 50px;
+            font-size: .75em;
+            font-weight: 700;
+            color: white;
+            transition: .3s;
+            @media (max-width: 991px) {
+                width: 40px;
+                height: 40px;
+                align-items: center;
+                justify-content: center;
+                padding: 0;
+                font-size: 1.125em;
+            }
+            i, span {
+                display: block;
+            }
+            i {
+                margin-right: .35em;
+                @media (max-width: 991px) {
+                    margin-right: 0 ;
+                }
+            }
+            span {
+                @media (max-width: 991px) {
+                    display: none;
+                }
+            }
+            &:hover {
+                background-color: var(--purple-color);
+            }
+        }
+    }
+
+    .header-cart {
+        @media (max-width: 991px) {
+            order: 3;
+        }
+        button {
+            padding: 0;
+            background-color: transparent;
+            border: none;
+            font-size: 1.5em;
+            color: var(--primary-color);
+            transition: .3s;
+            &:hover {
+                color: var(--purple-color);
+            }
+        }
+    }
+}
+
+.primary-home-banner {
+    a {
+        display: block;
+        img {
+            width: 100%;
+        }
+    }
+}
