@@ -5,6 +5,7 @@
     --secondary-color: #4b4f6a;
     --yellow-color: #f7c548;
     --purple-color: #90569e;
+    --yellow-light: #fffbe3;
 
     --primary-font: "Nunito", sans-serif;
 }
@@ -262,3 +263,87 @@ header {
         }
     }
 }
+
+/*Estilos del Footer*/
+
+    footer {
+    position: relative;
+    padding: 10px 0;
+    background-color: var(--yellow-light);
+     .footer-row {
+        display: flex;
+        align-items:flex-start;
+        justify-content: space-between;
+        height: 250px;
+        @media (max-width: 991px) {
+            flex-wrap: wrap;
+            }
+        }
+    }
+
+    .footer-logo {
+        @media (max-width: 991px) {
+            order: 0;
+            padding-bottom: 0px 0;
+        }
+        a {
+            display: block;
+            img {
+                width: 180px;
+                padding-top:30px;
+                @media (max-width: 767px) {
+                    width: 60px;
+                    }
+                }
+            }
+       }
+
+    .footer-menu {
+        @media (max-width: 991px) {
+            order: 1;
+        }
+        a {
+            display: flex;
+            align-items: center;
+            color: var(--primary-color);
+            font-weight: 700;
+            text-decoration: none;
+            transition: .3s;
+            i, span {
+                display: block;
+                }
+            &:hover {
+                color: var(--purple-color);
+                }
+            }
+        }
+
+    .footer-container {
+    margin: 0 auto; 
+    padding: 50px;
+    padding-left: 100px;
+    }
+
+    .footer-container-2 {
+    margin: 0 auto;
+    padding: 25px 50px 10px;
+    background-color: var(--yellow-color); 
+    text-align: center; 
+    }
+
+    .social-links {
+        @media (max-width: 991px) {
+            order: 0;
+            padding-bottom: 0px 0;
+        }
+        a {
+            display: block;
+            img {
+                width: 150px;
+                padding-top:10px;
+                @media (max-width: 767px) {
+                    width: 60px;
+                    }
+                }
+            }
+       }
