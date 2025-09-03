@@ -2,7 +2,7 @@ import Container from 'react-bootstrap/Container'
 import Form from 'react-bootstrap/Form'
 import logo from "../assets/logo-ludiverso-min.svg"
 
-function Header() {
+export default function Header() {
     return (
         <>
         <div className='header-top-msg'>
@@ -55,5 +55,3 @@ function Header() {
         </>
     )
 }
-
-export default Header
