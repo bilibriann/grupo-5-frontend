@@ -1,36 +1,44 @@
 import Container from 'react-bootstrap/Container'
-import bannerHome from '../assets/banner-home.png'
-import bannerHomeM from '../assets/banner-home-xs.png'
-import HomeCategoryCard from '../components/HomeCategoryCard'
+import Row from 'react-bootstrap/Row'
+import Col from 'react-bootstrap/Col'
 
-import categoryImage1 from "../assets/card-category-1.png"
-import categoryImage2 from "../assets/card-category-2.png"
-import categoryImage3 from "../assets/card-category-3.png"
+import HeroQuiz from "../components/HeroQuiz"
+import CategoryCards from "../components/CategoryCards"
+import imageWireframeCategory1 from "../assets/image-wireframe-category1.svg"
+import imageWireframeCategory2 from "../assets/image-wireframe-category2.svg"
+import imageWireframeCategory3 from "../assets/image-wireframe-category3.svg"
+import ImageWireframe from '../components/ImageWireframe'
 
 export default function Home() {
     return (
         <>
-        <Container className='p-0' fluid>
-            <div className='primary-home-banner'>
-                <a href="#">
-                    <img className='d-none d-md-block' src={bannerHome} alt="Quiz" />
-                    <img className='d-md-none d-xs-block' src={bannerHomeM} alt="Quiz" />
-                </a>
-            </div>
-        </Container>
-        <Container className='main-category-home'>
+        <HeroQuiz />
+        <Container className='category-cards'>
             <h2>Categorías</h2>
-            <div className='row-list-category'>
-                <div className='row-list-category__item'>
-                    <HomeCategoryCard image={categoryImage1} nameAlt="Modalidad" />
-                </div>
-                <div className='row-list-category__item'>
-                    <HomeCategoryCard image={categoryImage2} nameAlt="Complejidad" />
-                </div>
-                <div className='row-list-category__item'>
-                    <HomeCategoryCard image={categoryImage3} nameAlt="Objetivo o habilidad" />
-                </div>
-            </div>
+            <Row>
+                <Col>
+                    <CategoryCards href="/" image={imageWireframeCategory1} nameAlt="Por objetivo y beneficio" />
+                </Col>
+                <Col>
+                    <CategoryCards href="/" image={imageWireframeCategory2} nameAlt="Por modo de juego" />
+                </Col>
+                <Col>
+                    <CategoryCards href="/" image={imageWireframeCategory3} nameAlt="Por nivel de comlejidad" />
+                </Col>
+            </Row>
+        </Container>
+        <Container className='home-about'>
+            <Row>
+                <Col className='d-flex justify-content-center align-items-center'>
+                    <div className='home-about__txt'>
+                        <h2>Nuestro Propósito</h2>
+                        <p>Lorem ipsum toskjdumc dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempo111r incididunt ut nostrud exercitation maideimaide 22ullamco laboris nisi ut a11111liquip ex ea commodo consequat.</p>
+                    </div>
+                </Col>
+                <Col>
+                    <ImageWireframe widthLg={"100%"} widthXs={"100%"} />
+                </Col>
+            </Row>
         </Container>
         </>
     )

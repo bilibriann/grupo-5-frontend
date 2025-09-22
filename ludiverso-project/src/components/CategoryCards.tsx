@@ -1,18 +1,18 @@
 type HomeCategoryCardProps = {
     image: string,
     nameAlt: string,
-    onClick?: () => void
+    href: string
 }
 
-export default function HomeCategoryCard({image, nameAlt, onClick}: HomeCategoryCardProps) {
+export default function CategoryCards({image, nameAlt, href}: HomeCategoryCardProps) {
     return (
         <>
-        <div onClick={onClick} className="box-category">
+        <a href={href} className="box-category">
             <img 
                 src={image} 
                 alt={nameAlt}
             />
-        </div>
+        </a>
         </>
     )
 }
