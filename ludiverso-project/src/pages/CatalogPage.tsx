@@ -1,11 +1,11 @@
-import Container from 'react-bootstrap/Container'
+import FiltersNav from "../components/catalog/FiltersNav"
+import ListProducts from "../components/catalog/ListProducts"
 
 export default function CatalogPage() {
     return (
         <>
-        <Container>
-            <h1>Catalogo</h1>
-        </Container>
+        <FiltersNav />
+        <ListProducts />
         </>
     )
 }

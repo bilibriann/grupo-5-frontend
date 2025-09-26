@@ -2,7 +2,8 @@ import { useState, useEffect } from "react";
 import Container from 'react-bootstrap/Container'
 import Form from 'react-bootstrap/Form'
 import logo from "../assets/logo-wireframe.svg"
-import HeaderMenu from "../components/HeaderMenu"
+import NavMenu from "./NavMenu"
+import {Link} from "react-router"
 
 export default function Header() {
     const [darkMode, setDarkMode] = useState(false);
@@ -28,9 +29,9 @@ export default function Header() {
             <Container>
                 <div className='header-row'>
                     <div className='header-logo'>
-                            <a href=".">
+                            <Link to="/">
                                 <img src={logo} alt="Ludiverso" />
-                            </a>
+                            </Link>
                         </div>
                         <div className='header-search'>
                             <i className='bi bi-search'></i>
@@ -41,10 +42,10 @@ export default function Header() {
                             </Form.Control>
                         </div>
                         <div className='header-login'>
-                            <a href="#">
+                            <Link to="/login">
                                 <i className='bi bi-person-fill'></i>
                                 <span>¡Hola! Ingresa o registrate</span>
-                            </a>
+                            </Link>
                         </div>
                         <div className='header-dark-mode'>
                             <button onClick={() => setDarkMode(!darkMode)}>
@@ -57,7 +58,7 @@ export default function Header() {
                         </div>
                 </div>
                 <div className='menu-row'>
-                    <HeaderMenu />
+                    <NavMenu />
                 </div>
             </Container>
         </header>

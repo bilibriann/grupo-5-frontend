@@ -2,6 +2,7 @@ import Container from 'react-bootstrap/Container'
 import Row from 'react-bootstrap/Row'
 import Col from 'react-bootstrap/Col'
 import ImageWireframe from './ImageWireframe'
+import {Link} from "react-router"
 
 export default function HomeHero() {
     return (
@@ -16,7 +17,7 @@ export default function HomeHero() {
                         <div className='hero-txt'>
                             <h2>¡Descubre tus preferencias!</h2>
                             <p>haciendo un quiz de autoconocimiento</p>
-                            <a href="/quiz" className='hero-txt__btn btn-primary-color'>Quiz</a>
+                            <Link to="/quiz" className='hero-txt__btn btn-primary-color'>Quiz</Link>
                         </div>
                     </Col>
                 </Row>

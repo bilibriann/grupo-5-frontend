@@ -3,7 +3,7 @@ import Row from 'react-bootstrap/Row'
 import Col from 'react-bootstrap/Col'
 
 import HeroQuiz from "../components/HeroQuiz"
-import CategoryCards from "../components/CategoryCards"
+import CategoryCards from "../components/CategoryCard"
 import imageWireframeCategory1 from "../assets/image-wireframe-category1.svg"
 import imageWireframeCategory2 from "../assets/image-wireframe-category2.svg"
 import imageWireframeCategory3 from "../assets/image-wireframe-category3.svg"
