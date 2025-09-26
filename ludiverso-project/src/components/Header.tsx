@@ -1,30 +1,37 @@
+import { useState, useEffect } from "react";
 import Container from 'react-bootstrap/Container'
 import Form from 'react-bootstrap/Form'
-import logo from "../assets/logo-ludiverso-min.svg"
+import logo from "../assets/logo-wireframe.svg"
+import NavMenu from "./NavMenu"
+import {Link} from "react-router"
 
 export default function Header() {
+    const [darkMode, setDarkMode] = useState(false);
+    
+    useEffect(() => {
+        if (darkMode) {
+            document.documentElement.classList.add("dark")
+            localStorage.setItem("theme", "dark")
+        } else {
+            document.documentElement.classList.remove("dark")
+            localStorage.setItem("theme", "light")
+        }
+    }, [darkMode])
+
+    useEffect(() => {
+        const storedTheme = localStorage.getItem("theme")
+        if (storedTheme === "dark") setDarkMode(true)
+    }, [])
+
     return (
         <>
-        <div className='header-top-msg'>
-            <span>Mensaje para descuentos y promociones</span>
-        </div>
         <header>
             <Container>
                 <div className='header-row'>
                     <div className='header-logo'>
-                            <a href=".">
+                            <Link to="/">
                                 <img src={logo} alt="Ludiverso" />
-                            </a>
-                        </div>
-                        <div className='header-btn-category'>
-                            <button>
-                                <span className='header-btn-category__lines'>
-                                    <span className='header-btn-category__lines--l1'></span>
-                                    <span className='header-btn-category__lines--l2'></span>
-                                    <span className='header-btn-category__lines--l3'></span>
-                                </span>
-                                <span className='header-btn-category__txt'>Categorías</span>
-                            </button>
+                            </Link>
                         </div>
                         <div className='header-search'>
                             <i className='bi bi-search'></i>
@@ -35,20 +42,23 @@ export default function Header() {
                             </Form.Control>
                         </div>
                         <div className='header-login'>
-                            <a href="#">
+                            <Link to="/login">
                                 <i className='bi bi-person-fill'></i>
                                 <span>¡Hola! Ingresa o registrate</span>
-                            </a>
+                            </Link>
                         </div>
                         <div className='header-dark-mode'>
-                            <button>
-                                <i className='bi bi-moon-stars-fill'></i>
-                                <span>modo oscuro</span>
+                            <button onClick={() => setDarkMode(!darkMode)}>
+                                <i className={darkMode ? "bi bi-sun-fill" : "bi bi-moon-stars-fill"}></i>
+                                <span>{darkMode ? "Modo claro" : "Modo oscuro"}</span>
                             </button>
                         </div>
                         <div className='header-cart'>
                             <button><i className='bi bi-cart-fill'></i></button>
                         </div>
+                </div>
+                <div className='menu-row'>
+                    <NavMenu />
                 </div>
             </Container>
         </header>
