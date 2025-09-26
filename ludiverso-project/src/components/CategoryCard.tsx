@@ -1,18 +1,20 @@
+import {Link} from "react-router"
+
 type HomeCategoryCardProps = {
     image: string,
     nameAlt: string,
-    onClick?: () => void
+    href: string
 }
 
-export default function HomeCategoryCard({image, nameAlt, onClick}: HomeCategoryCardProps) {
+export default function CategoryCards({image, nameAlt, href}: HomeCategoryCardProps) {
     return (
         <>
-        <div onClick={onClick} className="box-category">
+        <Link to={href} className="box-category">
             <img 
                 src={image} 
                 alt={nameAlt}
             />
-        </div>
+        </Link>
         </>
     )
 }
