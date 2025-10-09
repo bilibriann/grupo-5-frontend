@@ -1,7 +1,7 @@
 ## Página: Catálogo de Productos
 
 * **Ruta:** `/pages`
-* **Componente (tsx) asociado:** [`src/pages/CatalogPage.tsx`](src/pages/Catalogo/Catalogo.tsx)
+* **Componente (tsx) asociado:** [`/ludiverso-project/src/pages/CatalogPage.tsx`](/ludiverso-project/src/pages/CatalogPage.tsx)
 
 ### Objeto de dominio: Producto
 
@@ -10,7 +10,7 @@ Representa la información de cada producto disponible en el catálogo del e-com
 ### Tipo (TypeScript)
 
 ```ts
-type Producto = {
+type Producto = {x
   id: string;
   image: string;
   brand: string;
