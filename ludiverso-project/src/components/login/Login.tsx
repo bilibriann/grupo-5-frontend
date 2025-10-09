@@ -1,5 +1,11 @@
 import {Link} from "react-router"
 
+// type CredentialsProps = { 
+//     email: string,
+//     password: string,
+//     recordarSesion: boolean
+// }
+
 export default function Login() {
     return (
         <>
