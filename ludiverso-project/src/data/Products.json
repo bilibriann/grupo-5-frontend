@@ -1,0 +1,52 @@
+[
+    {
+        "id": "p1",
+        "image": "img-product-wireframe.svg",
+        "brand": "Asmodee",
+        "name": "El señor de los anillos, duelo por la tierra media",
+        "rating": 5,
+        "dcto": 20,
+        "price": 59990,
+        "priceBefore": 74990
+    },
+    {
+        "id": "p2",
+        "image": "img-product-wireframe.svg",
+        "brand": "Asmodee",
+        "name": "El señor de los anillos, duelo por la tierra media",
+        "rating": 5,
+        "dcto": 20,
+        "price": 59990,
+        "priceBefore": 74990
+    },
+    {
+        "id": "p3",
+        "image": "img-product-wireframe.svg",
+        "brand": "Asmodee",
+        "name": "El señor de los anillos, duelo por la tierra media",
+        "rating": 5,
+        "dcto": 20,
+        "price": 59990,
+        "priceBefore": 74990
+    },
+    {
+        "id": "p4",
+        "image": "img-product-wireframe.svg",
+        "brand": "Asmodee",
+        "name": "El señor de los anillos, duelo por la tierra media",
+        "rating": 5,
+        "dcto": 20,
+        "price": 59990,
+        "priceBefore": 74990
+    },
+    {
+        "id": "p5",
+        "image": "img-product-wireframe.svg",
+        "brand": "Asmodee",
+        "name": "El señor de los anillos, duelo por la tierra media",
+        "rating": 5,
+        "dcto": 20,
+        "price": 59990,
+        "priceBefore": 74990
+    }
+]
