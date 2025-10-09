@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 type ProductProps = {
     id: string,
     image: string,
@@ -23,7 +25,7 @@ export default function ProductCard(props: ProductProps) {
             </div>
             <div className="box-product__info">
                 <h4>{brand}</h4>
-                <h3>{name}</h3>
+                <h3><Link to={`/product/${id}`}>{name}</Link></h3>
                 {"⭐".repeat(Math.floor(Number(rating)))}
                 {/* {"☆".repeat(5 - Math.floor(Number(rating)))} */}
                 {/* <span className="box-product-rating">{rating}</span> */}

@@ -1,5 +1,5 @@
 import Container from 'react-bootstrap/Container'
-import Login from '../components/Login'
+import Login from '../components/login/Login'
 
 export default function LoginPage() {
     return (
