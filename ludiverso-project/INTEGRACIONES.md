@@ -1,7 +1,9 @@
+# INTEGRACIONES.md
+
 ## Página: Catálogo de Productos
 
-* **Ruta:** `/pages`
-* **Componente (tsx) asociado:** [`/ludiverso-project/src/pages/CatalogPage.tsx`](/ludiverso-project/src/pages/CatalogPage.tsx)
+* **Ruta:** `src/components/catalog/`
+* **Componente (tsx) asociado:** [`src/components/catalog/ProductCard.tsx`](src/components/catalog/ProductCard.tsx)
 
 ### Objeto de dominio: Producto
 
