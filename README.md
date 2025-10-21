@@ -1,69 +1,42 @@
-# React + TypeScript + Vite
+# Proyecto Ludomentor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Instalación y Ejecución Local
 
-Currently, two official plugins are available:
+Este proyecto está desarrollado con **React** y **Vite**.
+A continuación encontrarás las instrucciones necesarias para configurarlo y ejecutarlo en tu entorno local sin errores.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Instalación de Dependencias
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+En la raíz del proyecto, ejecuta el siguiente comando para instalar todas las dependencias definidas en `package.json`:
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Ejecución en Desarrollo
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Para iniciar el servidor de desarrollo con **compilación**, ejecuta:
+
+```bash
+npm run dev
 ```
+
+Esto iniciará la aplicación y podrás acceder a ella desde la dirección que indique la terminal (por defecto [http://localhost:5173](http://localhost:5173)).
+
+---
+
+## Compilación para Producción
+
+Para compilar y optimizar la aplicación para un entorno de **producción**, ejecuta:
+
+```bash
+npm run build
+```
+
+Esto generará una carpeta `dist/` lista para ser desplegada en cualquier servidor web.
+
+---
