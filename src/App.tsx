@@ -7,6 +7,7 @@ import CatalogPage from './pages/CatalogPage'
 import LoginPage from './pages/LoginPage'
 import AccountPage from './pages/AccountPage'
 import ProductPage from './pages/ProductPage'
+import CartPage from './pages/CartPage'
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
           <Route path='quiz' element={<QuizPage />} ></Route>
           <Route path='catalog' element={<CatalogPage />} ></Route>
           <Route path="/product/:id" element={<ProductPage />} />
+          <Route path="/cart" element={<CartPage />} />
         </Route>
       </Routes>
     </>

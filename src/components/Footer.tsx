@@ -1,5 +1,5 @@
 import Container from 'react-bootstrap/Container'
-import logoFoorterWireframes from '../assets/logo-footer-wireframe.svg'
+import logoFoorterWireframes from '../assets/logo-wireframe.svg'
 import iconInstagram from '../assets/icon-footer1.svg'
 import iconFacebook from '../assets/icon-footer2.svg'
 import iconWhatsapp from '../assets/icon-footer3.svg'
@@ -16,7 +16,7 @@ export default function Footer() {
                         <a href="/" className='logo-footer'>
                             <img src={logoFoorterWireframes} alt="Ludiverso" />
                         </a>
-                        <p>Qorem ipsum dolor sit amet, consectetur adipiscing elit, onsectetur adipiscing elit.</p>
+                        <p>Qorem ipsum dolor sit amet, consectetur adipiscing elit,</p>
                     </div>
                             
                     <div className='footer-row__col'>
@@ -54,7 +54,7 @@ export default function Footer() {
                     </div>  
                 </div>
                 <div className='footer-bottom'>
-                    <span>Copyright © 2025 Tienda de juegos en Chile | Ludiverso. Creada por grupo Lúdicos</span>
+                    <span>Copyright © 2025 Tienda de juegos en Chile | Ludomentor. Creada por grupo Lúdicos</span>
                 </div>
             </Container>
         </footer>

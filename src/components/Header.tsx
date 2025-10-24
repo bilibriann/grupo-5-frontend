@@ -4,9 +4,14 @@ import Form from 'react-bootstrap/Form'
 import logo from "../assets/logo-wireframe.svg"
 import NavMenu from "./NavMenu"
 import {Link} from "react-router"
+import { useSelector } from "react-redux";
+import type { RootType } from "../redux/store";
 
 export default function Header() {
     const [darkMode, setDarkMode] = useState(false);
+    const { productList } = useSelector((state: RootType) => state.products);
+
+    const totalItems = productList.reduce((acc, p) => acc + p.cantidad, 0);
     
     useEffect(() => {
         if (darkMode) {
@@ -27,38 +32,50 @@ export default function Header() {
         <>
         <header>
             <Container>
-                <div className='header-row'>
-                    <div className='header-logo'>
-                            <Link to="/">
-                                <img src={logo} alt="Ludiverso" />
-                            </Link>
+                <div className="nav-header">
+                    <div className="nav-header__logo">
+                        <Link to="/">
+                            <img src={logo} alt="Ludiverso" />
+                        </Link>
+                    </div>
+                    <div className="nav-header__content">
+                        <div className='header-row'>
+                            <div className="btn-quiz">
+                                <Link to="/quiz">Quiz</Link>
+                            </div>
+                            <div className='header-search'>
+                                <i className='bi bi-search'></i>
+                                <Form.Control 
+                                    id='input-search'
+                                    type='text'
+                                    placeholder='¿Qué juego necesitas?'>
+                                </Form.Control>
+                            </div>
+                            <div className='header-login'>
+                                <Link to="/login">
+                                    <i className='bi bi-person-fill'></i>
+                                    <span>¡Hola! Ingresa o registrate</span>
+                                </Link>
+                            </div>
+                            <div className='header-dark-mode'>
+                                <button onClick={() => setDarkMode(!darkMode)}>
+                                    <i className={darkMode ? "bi bi-sun-fill" : "bi bi-moon-stars-fill"}></i>
+                                    <span>{darkMode ? "Modo claro" : "Modo oscuro"}</span>
+                                </button>
+                            </div>
+                            <div className='header-cart'>
+                                <Link to="/cart">
+                                    <i className='bi bi-cart-fill'></i>
+                                    {totalItems > 0 && (
+                                        <span>{totalItems}</span>
+                                    )}
+                                </Link>
+                            </div>
                         </div>
-                        <div className='header-search'>
-                            <i className='bi bi-search'></i>
-                            <Form.Control 
-                                id='input-search'
-                                type='text'
-                                placeholder='¿Qué juego necesitas?'>
-                            </Form.Control>
+                        <div className='menu-row'>
+                            <NavMenu />
                         </div>
-                        <div className='header-login'>
-                            <Link to="/login">
-                                <i className='bi bi-person-fill'></i>
-                                <span>¡Hola! Ingresa o registrate</span>
-                            </Link>
-                        </div>
-                        <div className='header-dark-mode'>
-                            <button onClick={() => setDarkMode(!darkMode)}>
-                                <i className={darkMode ? "bi bi-sun-fill" : "bi bi-moon-stars-fill"}></i>
-                                <span>{darkMode ? "Modo claro" : "Modo oscuro"}</span>
-                            </button>
-                        </div>
-                        <div className='header-cart'>
-                            <button><i className='bi bi-cart-fill'></i></button>
-                        </div>
-                </div>
-                <div className='menu-row'>
-                    <NavMenu />
+                    </div>
                 </div>
             </Container>
         </header>

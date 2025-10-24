@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="./src/assets/logo-readme.svg">
+</p>
+
 # Proyecto Ludomentor
 
 ## Instalación y Ejecución Local
