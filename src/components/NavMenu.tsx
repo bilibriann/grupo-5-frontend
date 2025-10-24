@@ -5,11 +5,8 @@ export default function NavMenu() {
         <>
         <nav>
             <ul>
-                <li className="quiz">
-                    <NavLink className={({isActive}) => {return isActive ? "link-active" : "link-disabled"}} to="/quiz">QUIZ</NavLink>
-                </li>
                 <li>
-                    <NavLink to="/catalog">Catálogo</NavLink>
+                    <NavLink className={({isActive}) => {return isActive ? "link-active" : "link-disabled"}} to="/catalog">Catálogo</NavLink>
                 </li>
                 <li>
                     <NavLink to="/">Por objetivo o beneficio</NavLink>
