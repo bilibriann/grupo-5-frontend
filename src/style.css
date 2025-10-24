@@ -7,15 +7,18 @@
     --purple-color: #90569e;
     --yellow-light: #fffbe3;
 
+    --wireframe-primary-gray-dark: #2C2C2C;
     --wireframe-primary-gray: #F5F5F4;
+    --wireframe-secondary-gray: #6B6B6B;
+    --wireframe-primary-beige: #EEECE4;
 
     --primary-font: "Nunito", sans-serif;
     --wireframe-font: "Poppins", sans-serif;
 }
 
 ::selection {
-    background-color: black;
-    color: white;
+    background-color: var(--wireframe-primary-gray-dark);
+    color: var(--wireframe-primary-beige);
 }
 
 h1, h2, h3, h4, h5 {
@@ -46,8 +49,8 @@ body {
 
 header {
     position: relative;
-    padding: 20px 0 10px;
-    background-color: #BFBFBF;
+    padding: 18px 0;
+    background-color: var(--wireframe-primary-gray-dark);
     .header-row {
         display: flex;
         align-items: center;
@@ -57,18 +60,21 @@ header {
         }
     }
 
-    .header-logo {
-        @media (max-width: 991px) {
-            order: 0;
-        }
-        a {
-            display: block;
-            img {
-                width: 200px;
-                @media (max-width: 767px) {
-                    width: 60px;
+    .nav-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .nav-header__logo {
+            margin-right: 25px;
+            a {
+                display: block;
+                img {
+                    display: block;
                 }
             }
+        }
+        .nav-header__content {
+            width: 100%;
         }
     }
 
@@ -141,6 +147,19 @@ header {
         }
     }
 
+    .btn-quiz {
+        a {
+            display: inline-block;
+            background-color: var(--wireframe-secondary-gray);
+            padding: .5em 1.5em;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 900;
+            color: var(--wireframe-primary-beige);
+            text-transform: uppercase;
+        }
+    }
+
     .header-search {
         position: relative;
         @media (max-width: 991px) {
@@ -196,7 +215,7 @@ header {
             display: flex;
             align-items: center;
             font-size: 14px;
-            color: black;
+            color: var(--wireframe-primary-beige);
             font-weight: 600;
             text-decoration: none;
             transition: .3s;
@@ -206,9 +225,6 @@ header {
             i {
                 margin-right: .35em;
                 font-size: 20px;
-            }
-            &:hover {
-                color: black;
             }
         }
     }
@@ -228,7 +244,7 @@ header {
             border-radius: 50px;
             font-size: .75em;
             font-weight: 500;
-            color: white;
+            color: var(--wireframe-primary-beige);
             transition: .3s;
             @media (max-width: 991px) {
                 width: 40px;
@@ -256,19 +272,29 @@ header {
     }
 
     .header-cart {
+        position: relative;
         @media (max-width: 991px) {
             order: 3;
         }
-        button {
+        a {
             padding: 0;
             background-color: transparent;
             border: none;
             font-size: 1.5em;
-            color: black;
+            color: var(--wireframe-primary-beige);
             transition: .3s;
-            &:hover {
-                color: black;
-            }
+        }
+        span {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: #CF3B3B;
+            border-radius: 50px;
+            font-size: 12px;
+            text-align: center;
+            line-height: 20px;
+            top: -3px;
+            right: -8px;
         }
     }
     .menu-row {
@@ -276,7 +302,7 @@ header {
         nav {
             margin: 30px 0 0;
             padding: 6px 0 0;
-            border-top: 1px solid black;
+            border-top: 1px solid var(--wireframe-primary-beige);
             ul {
                 display: flex;
                 align-items: center;
@@ -290,8 +316,9 @@ header {
                         padding: 0 20px;
                         border-radius: 5px;
                         font-size: 18px;
-                        color: black;
+                        color: var(--wireframe-primary-beige);
                         text-decoration: none;
+                        font-weight: normal;
                         transition: .3s;
                     }
                     &.quiz {
@@ -538,6 +565,7 @@ footer {
             margin: 0 0 1em;
             img {
                 display: block;
+                margin: auto;
             }
         }
         .footer-menu {
@@ -550,6 +578,7 @@ footer {
                     display: block;
                     color: black;
                     text-decoration: none;
+                    font-weight: normal;
                 }
             }
         }
@@ -597,7 +626,7 @@ footer {
     header {
         .header-dark-mode {
             button {
-                background-color: white;
+                background-color: var(--wireframe-primary-beige);
                 color: black;
             }
         }
