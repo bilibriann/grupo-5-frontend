@@ -51,7 +51,7 @@ export const productSlice = createSlice({
             }
 
             state.total = state.productList.reduce(
-                (acc, product) => acc + product.price * product.cantidad,
+                (acc, product) => acc + product.precio * product.cantidad,
                 0
             )
             state.createAt = new Date().getTime();
@@ -69,7 +69,7 @@ export const productSlice = createSlice({
 
             state.productList = updatedList;
             state.total = updatedList.reduce(
-                (acc, product) => acc + product.price * product.cantidad,
+                (acc, product) => acc + product.precio * product.cantidad,
                 0
             )
             state.createAt = new Date().getTime();

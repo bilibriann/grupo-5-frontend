@@ -40,10 +40,10 @@ export default function PageCart() {
                                 {/* <td>
                                     <img src={producto.image} alt={producto.name} width={60} />
                                 </td> */}
-                                <td>{producto.name}</td>
-                                <td>${producto.price.toLocaleString()}</td>
+                                <td>{producto.nombre}</td>
+                                <td>${producto.precio.toLocaleString()}</td>
                                 <td>{producto.cantidad}</td>
-                                <td>${(producto.price * producto.cantidad).toLocaleString()}</td>
+                                <td>${(producto.precio * producto.cantidad).toLocaleString()}</td>
                                 <td>
                                 <Button variant="danger" size="sm" onClick={() => handleRemoveProduct(producto.id)}>Quitar</Button>
                             </td>

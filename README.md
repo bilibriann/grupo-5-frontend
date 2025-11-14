@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./src/assets/logo-readme.svg">
+    <img src="./docs/logo-readme.svg">
 </p>
 
 # Proyecto Ludomentor
