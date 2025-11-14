@@ -25,22 +25,36 @@ type CredentialsProps = {
 
 ### Objeto de dominio: ProductProps
 
-Representa la información de cada card de producto en el catálogo del e-commerce.
+Representa la información de cada producto obtenida desde el backend (API pública en AWS).
+Los datos reemplazan el JSON local y se obtienen dinámicamente mediante una solicitud HTTP GET.
 
 ### Tipo (TypeScript)
 
 ```ts
-type Producto = {
+export type Product = {
   id: string;
-  image: string;
-  brand: string;
-  name: string;
-  rating: number;
-  dcto: number;
-  price: number;
-  priceBefore: number;
-}
+  nombre: string;
+  descripcion: string;
+  precio: number;
+  categoria: string;
+  stock: number;
+  perfil: string;
+  destacado: string;
+  habilitado: boolean;
+};
 ```
+
+### Detalles de integración
+
+| Campo                       | Descripción                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------ |
+| **URL Swagger**             | [http://18.116.203.40:4000/docs/catalogo](http://18.116.203.40:4000/docs/catalogo)         |
+| **Endpoint**                | `GET /catalogo/productos`                                                                  |
+| **Ruta en frontend**        | `/catalogo`                                                                                |
+| **Componente principal**    | `ListProduct.tsx`                                                                          |
+| **Estado de integración**   | ✅ **TERMINADA**                                                                            |
+| **Tarea frontend asociada** | [https://github.com/bootcamp-uchile-2025/grupo-5-frontend/issues/80]([FRONTEND]Implementar obtención de productos desde API del catálogo (integración frontend-backend)) |
+
 
 ## Página: Detalle del producto
 
