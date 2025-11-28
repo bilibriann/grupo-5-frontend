@@ -1,14 +1,18 @@
 import Container from 'react-bootstrap/Container'
-import Row from 'react-bootstrap/Row'
-import Col from 'react-bootstrap/Col'
-import ImageWireframe from './ImageWireframe'
+import bgHeroHome from "../assets/bg-hero-home.png"
+// import Row from 'react-bootstrap/Row'
+// import Col from 'react-bootstrap/Col'
+// import ImageWireframe from './ImageWireframe'
 import {Link} from "react-router"
 
 export default function HomeHero() {
     return (
         <>
-        <Container className='hero-quiz bg-primary-color' fluid>
-            <Container>
+        <Container className='p-0 hero-quiz bg-primary-color' fluid>
+            <Link to="/quiz" className='bg-hero-home'>
+                <img src={bgHeroHome} alt="Quiz" />
+            </Link>
+            {/* <Container>
                 <Row>
                     <Col>
                         <ImageWireframe widthLg={"465px"} widthXs={"100%"} />
@@ -21,7 +25,7 @@ export default function HomeHero() {
                         </div>
                     </Col>
                 </Row>
-            </Container>
+            </Container> */}
         </Container>
         </>
     )
