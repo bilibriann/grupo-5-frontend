@@ -10,6 +10,7 @@ import ProductCard from "./ProductCard";
 import type { Product } from "../../types/Product";
 import { addProduct } from "../../redux/productSlice";
 import {Link} from "react-router"
+import defaultImage from "../../assets/default-image.png";
 
 
 export default function ListProduct() {
@@ -85,7 +86,6 @@ export default function ListProduct() {
                 <Col key={p.id} xs={12} sm={6} md={4} lg={3}>
                 <ProductCard
                     {...p}
-                    image="/default-product.png"
                     onAdd={() => handleAddProduct(p)}
                 />
                 </Col>
@@ -95,15 +95,20 @@ export default function ListProduct() {
       
         <Modal show={showModal} onHide={handleClose} centered>
                 <Modal.Header closeButton>
-                    <Modal.Title>Producto agregado</Modal.Title>
+                    <Modal.Title>Producto agregado exitosamente</Modal.Title>
                 </Modal.Header>
                 <Modal.Body>
-                    <p><strong>{productName}</strong> fue agregado al carrito.</p>
+                    <div className="row-modal-prduct-content">
+                        <Row>
+                            <Col><img src={defaultImage} alt="Product default" /></Col>
+                            <Col><p><strong>{productName}</strong></p></Col>
+                        </Row>
+                    </div>
                 </Modal.Body>
                 <Modal.Footer>
                     <Button variant="secondary" onClick={handleClose}>Seguir comprando</Button>
                     <Link to="/cart">
-                        <Button variant="primary">Ir al carrito</Button>
+                        <Button variant="primary">Ver carrito</Button>
                     </Link>
             </Modal.Footer>
         </Modal>
