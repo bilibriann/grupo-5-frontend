@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import defaultImage from "../../assets/default-image.png";
 
 // type ProductProps = {
 //     id: string;
@@ -22,22 +23,18 @@ type ProductProps = {
   perfil: string;
   destacado: string;
   habilitado: boolean;
-  image?: string;
   onAdd: () => void;
 };
 
 export default function ProductCard(props: ProductProps) {
-    const { id, nombre, descripcion, precio, categoria, image, onAdd } = props;
+    const { id, nombre, descripcion, precio, categoria, onAdd } = props;
 
 
     return (
         <div className="box-product">
             <div className="box-product__image">
                 <Link to={`/product/${id}`}>
-                    <img
-                        src={image || "/img-product-wireframe.svg"}
-                        alt={nombre}
-                    />
+                    <img src={defaultImage} alt={nombre} />
                 </Link>
             </div>
 
