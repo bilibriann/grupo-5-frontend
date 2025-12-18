@@ -1,10 +1,11 @@
 import Container from 'react-bootstrap/Container'
+import RegisterForm from "../components/account/RegisterForm"
 
 export default function AccountPage() {
     return (
         <>
         <Container>
-            <h1>Regístrate</h1>
+            <RegisterForm />
         </Container>
         </>
     )
