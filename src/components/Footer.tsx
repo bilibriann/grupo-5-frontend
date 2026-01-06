@@ -1,5 +1,5 @@
 import Container from 'react-bootstrap/Container'
-import logoFoorter from '../assets/logo-footer.svg'
+import logoFooter from '../assets/logo-footer.svg'
 import iconInstagram from '../assets/icon-footer1.svg'
 import iconFacebook from '../assets/icon-footer2.svg'
 import iconWhatsapp from '../assets/icon-footer3.svg'
@@ -14,7 +14,7 @@ export default function Footer() {
                 <div className='footer-row'>
                     <div className='footer-row__col'>
                         <a href="/" className='logo-footer'>
-                            <img src={logoFoorter} alt="Ludiverso" />
+                            <img src={logoFooter} alt="Ludiverso" />
                         </a>
                     </div>
                             

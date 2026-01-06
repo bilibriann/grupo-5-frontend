@@ -60,7 +60,7 @@ export default function Header() {
                          <div className='header-login'>
                             <Link to="/login">
                                 <i className='bi bi-person-fill'></i>
-                                <span>Regístrate aquí</span>
+                                <span>Iniciar sesión</span>
                             </Link>
                         </div>
                         {/* <div className='header-dark-mode'>
